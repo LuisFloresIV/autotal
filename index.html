@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BrillaCar – Lavado de autos a domicilio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="navbar__logo">
+            <!-- Puedes cambiar el nombre -->
+            <span class="logo-icon">🚗</span>
+            <span class="logo-text">AUTOTAL</span>
+        </div>
+
+        <nav class="navbar__links">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#como-funciona">¿Cómo funciona?</a>
+            <a href="#precios">Precios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button class="navbar__toggle" id="navbarToggle" aria-label="Abrir menú">
+            ☰
+        </button>
+    </header>
+
+    <!-- Menú móvil -->
+    <nav class="navbar-mobile" id="navbarMobile">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#como-funciona">¿Cómo funciona?</a>
+        <a href="#precios">Precios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero__content">
+            <h1>Lavado de autos a domicilio</h1>
+            <p>
+                Olvídate de las filas y el tráfico. Vamos hasta tu casa, oficina o donde estés
+                y dejamos tu auto como nuevo.
+            </p>
+            <div class="hero__buttons">
+                <a href="#contacto" class="btn btn-primary">Agendar lavado</a>
+                <!-- Cambia el número por el de tu negocio -->
+                <a href="https://wa.me/5215555555555?text=Hola,%20quiero%20agendar%20un%20lavado%20a%20domicilio"
+                   target="_blank"
+                   class="btn btn-outline">
+                    Enviar WhatsApp
+                </a>
+            </div>
+            <div class="hero__badges">
+                <span>✨ Servicio a domicilio</span>
+                <span>🕒 Horarios flexibles</span>
+                <span>💦 Productos de calidad</span>
+            </div>
+        </div>
+        <div class="hero__image">
+            <div class="hero-car-card">
+                <div class="hero-car"></div>
+                <p>Tu auto, limpio sin salir de casa.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="section" id="servicios">
+        <div class="section__header">
+            <h2>Servicios</h2>
+            <p>Elige el tipo de lavado que mejor se adapte a tu auto y a tu tiempo.</p>
+        </div>
+
+        <div class="cards-grid">
+            <article class="card">
+                <h3>Lavado Express</h3>
+                <p>Ideal para cuando tienes prisa. Enjuague, shampoo y secado exterior.</p>
+                <ul>
+                    <li>Enjuague exterior</li>
+                    <li>Shampoo y secado</li>
+                    <li>Vidrios por fuera</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h3>Lavado Completo</h3>
+                <p>Por dentro y por fuera, perfecto para tu día a día.</p>
+                <ul>
+                    <li>Lavado exterior completo</li>
+                    <li>Aspirado interior</li>
+                    <li>Tablero y plásticos</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h3>Detailing Premium</h3>
+                <p>Para los que aman su auto. Detalle profundo y acabados premium.</p>
+                <ul>
+                    <li>Lavado y encerado</li>
+                    <li>Limpieza profunda interior</li>
+                    <li>Tratamiento a rines y llantas</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h3>Motos & Flotillas</h3>
+                <p>Opciones especiales para motos o flotillas empresariales.</p>
+                <ul>
+                    <li>Planes personalizados</li>
+                    <li>Facturación disponible</li>
+                    <li>Atención a empresas</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section section-alt" id="como-funciona">
+        <div class="section__header">
+            <h2>¿Cómo funciona?</h2>
+            <p>En tres pasos muy simples tu auto queda reluciente.</p>
+        </div>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step__number">1</div>
+                <h3>Nos contactas</h3>
+                <p>
+                    Agenda por WhatsApp o desde el formulario, eligiendo fecha, hora y tipo de servicio.
+                </p>
+            </div>
+            <div class="step">
+                <div class="step__number">2</div>
+                <h3>Vamos a tu ubicación</h3>
+                <p>
+                    Llegamos a tu domicilio, oficina o punto de encuentro con todo el equipo necesario.
+                </p>
+            </div>
+            <div class="step">
+                <div class="step__number">3</div>
+                <h3>Dejamos tu auto impecable</h3>
+                <p>
+                    Realizamos el servicio contratado y al final revisas el resultado con nosotros.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Precios -->
+    <section class="section" id="precios">
+        <div class="section__header">
+            <h2>Paquetes y precios</h2>
+            <p>Ejemplo de paquetes que puedes ajustar según tu zona y tarifas.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Express</h3>
+                <p class="pricing-card__price">$150 MXN</p>
+                <p class="pricing-card__desc">Sedán / Hatchback</p>
+                <ul>
+                    <li>Lavado exterior rápido</li>
+                    <li>Vidrios exteriores</li>
+                    <li>Tiempo estimado: 25 min</li>
+                </ul>
+            </div>
+
+            <div class="pricing-card pricing-card--highlight">
+                <h3>Completo</h3>
+                <p class="pricing-card__price">$250 MXN</p>
+                <p class="pricing-card__desc">Sedán / SUV pequeña</p>
+                <ul>
+                    <li>Exterior + interior</li>
+                    <li>Aspirado y tablero</li>
+                    <li>Tiempo estimado: 45–60 min</li>
+                </ul>
+                <span class="badge">Más solicitado</span>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Premium</h3>
+                <p class="pricing-card__price">$400 MXN</p>
+                <p class="pricing-card__desc">Sedán / SUV</p>
+                <ul>
+                    <li>Lavado completo</li>
+                    <li>Encerado ligero</li>
+                    <li>Detalle interior</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="section section-alt" id="testimonios">
+        <div class="section__header">
+            <h2>Lo que dicen nuestros clientes</h2>
+        </div>
+
+        <div class="testimonials">
+            <article class="testimonial">
+                <p>
+                    “Llegaron puntuales a mi oficina y en menos de una hora mi coche estaba
+                    como nuevo. Súper recomendados.”
+                </p>
+                <span>— Ana, CDMX</span>
+            </article>
+
+            <article class="testimonial">
+                <p>
+                    “Me encantó el servicio premium, el brillo del coche se nota cañón.
+                    Muy buen trato y precio justo.”
+                </p>
+                <span>— Luis, Naucalpan</span>
+            </article>
+
+            <article class="testimonial">
+                <p>
+                    “Tengo flotilla de autos y me armaron un plan a la medida.
+                    Ahorro tiempo y siempre están limpios.”
+                </p>
+                <span>— Karen, empresa de ventas</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+        <div class="section__header">
+            <h2>Agenda tu lavado</h2>
+            <p>Déjanos tus datos y te confirmamos por WhatsApp.</p>
+        </div>
+
+        <div class="contact-wrapper">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo *</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez" />
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">WhatsApp *</label>
+                    <input type="tel" id="telefono" name="telefono" required placeholder="Ej. 55 1234 5678" />
+                </div>
+
+                <div class="form-group">
+                    <label for="zona">Zona / Colonia *</label>
+                    <input type="text" id="zona" name="zona" required placeholder="Ej. Narvarte, CDMX" />
+                </div>
+
+                <div class="form-group">
+                    <label for="servicio">Tipo de servicio *</label>
+                    <select id="servicio" name="servicio" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="Express">Lavado Express</option>
+                        <option value="Completo">Lavado Completo</option>
+                        <option value="Premium">Detailing Premium</option>
+                        <option value="Flotilla">Motos / Flotilla</option>
+                    </select>
+                </div>
+
+                <div class="form-group two-columns">
+                    <div>
+                        <label for="fecha">Fecha deseada *</label>
+                        <input type="date" id="fecha" name="fecha" required />
+                    </div>
+                    <div class="form-group">
+    <label for="hora">Horario aproximado *</label>
+    <select id="hora" name="hora" required>
+        <option value="">Selecciona un horario</option>
+        <option value="08:00">8:00 am</option>
+        <option value="09:00">9:00 am</option>
+        <option value="10:00">10:00 am</option>
+        <option value="11:00">11:00 am</option>
+        <option value="12:00">12:00 pm</option>
+        <option value="13:00">1:00 pm</option>
+        <option value="14:00">2:00 pm</option>
+        <option value="15:00">3:00 pm</option>
+        <option value="16:00">4:00 pm</option>
+        <option value="17:00">5:00 pm</option>
+        <option value="18:00">6:00 pm</option>
+        <option value="19:00">7:00 pm</option>
+        <option value="20:00">8:00 pm</option>
+    </select>
+</div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="comentarios">Comentarios (opcional)</label>
+                    <textarea id="comentarios" name="comentarios" rows="3" placeholder="Color del auto, referencias de ubicación, etc."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                    Enviar solicitud
+                </button>
+
+                <p class="form-message" id="formMessage"></p>
+            </form>
+
+            <div class="contact-info">
+                <h3>También puedes escribirnos</h3>
+                <p>Respondemos más rápido por WhatsApp.</p>
+                <a class="btn btn-outline btn-whatsapp"
+                   href="https://wa.me/5217341424014?text=Hola,%20quiero%20agendar%20un%20lavado%20a%20domicilio."
+                   target="_blank">
+                    Chatear por WhatsApp
+                </a>
+                <ul class="contact-list">
+                    <li><strong>Horario:</strong> Lunes a domingo, 8:00 am – 8:00 pm</li>
+                    <li><strong>Servicio:</strong> A domicilio en zona local</li>
+                    <li><strong>Pago:</strong> Efectivo, transferencia</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> AUTOTAL – Lavado de autos a domicilio. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
